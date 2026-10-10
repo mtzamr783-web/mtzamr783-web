@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
+<img src="https://github.com/mtzamr783-web/mtzamr783-web/blob/main/moataz-amer-banner.gif?raw=true" alt="Hello coders - I'm Moataz Amer" width="60%"/> <br>
 
 # معتز عامر | Moataz Amer 👋
 
-### 🎓 Computer Science & Technology Student | Cybersecurity Enthusiast
+### 🎓 Computer Science & Technology Student | Cybersecurity Enthusiast | 🛡️ Blue Team Path
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moataz-amer-539a02332?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1NNown4KTk/)
@@ -21,6 +21,7 @@
 ![University](https://img.shields.io/badge/University-Al--Azhar%20University-blue?style=for-the-badge&logo=education)
 ![Academic Status](https://img.shields.io/badge/Academic%20Status-3rd%20Year%20Student-darkgreen?style=for-the-badge&logo=graduation-cap)
 ![Focus](https://img.shields.io/badge/Focus-Cybersecurity%20%26%20Networks-red?style=for-the-badge&logo=shakti)
+![Chosen Path](https://img.shields.io/badge/Chosen%20Path-Blue%20Team-1f6feb?style=for-the-badge)
 
 </div>
 
@@ -30,7 +31,8 @@
 - 🏫 **University & College:** Al-Azhar University - Faculty of Technology and Education, specializing in **Computer Science (حاسب آلي)**.
 - 📚 **Academic Foundations:** Currently a **3rd-year student**, focusing on Software Engineering, Web Applications, and Desktop Applications development.
 - 💻 **Core Concepts Mastered:** Successfully completed advanced computing blocks including **Data Structures & Algorithms (DSA)**, **Object-Oriented Programming (OOP)**, and essential Computer Networks.
-- 🎯 **Current Milestone:** Deepening network mastery, advancing **Python automation** scripting, and building solid practical blueprints in **Cybersecurity & Network Security**.
+- 🛡️ **Chosen Path:** I have chosen the **Blue Team** track (Defensive Security & SOC analysis), building the foundations to detect, analyze, and respond to threats.
+- 🎯 **Current Milestone:** Completed the **TryHackMe Pre-Security Path**, deepening network mastery, advancing **Python automation** scripting, and building solid practical blueprints in **Cybersecurity & Network Security**.
 
 <hr></hr>
 
@@ -56,7 +58,17 @@
 ---
 
 #### 📂 [🌐 Networking (ملخصات ودراسة كورس الشبكات)](https://github.com/mtzamr783-web/cybersecurity-roadmap/tree/main/2-Network-Plus)
-المجلد المخصص لملفات وملاحظات كورس شبكات الكمبيوتر داخل مستودع خريطة الطريق
+أخدت كورس **CompTIA Network+** كامل ووثّقته خطوة بخطوة، شابتر ورا شابتر، في ملفات Markdown مرتبة ومنسقة: درس تمهيدي في أساسيات الشبكات + **23 موضوع** بالتفصيل، من مقدمة الشبكات ونموذجي OSI و TCP/IP والـ Subnetting والتوجيه (Routing) والـ IPv6، لحد الأمن والتهديدات وأدوات سطر الأوامر واستكشاف الأعطال ومراقبة الشبكات.
+
+* 📄 **[README (الفهرس الرئيسي)](https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/2-Network-Plus/README.md)** - فهرس بكل المواضيع، وتحت كل موضوع جدول محتوياته بروابط مباشرة لأي نقطة جوه الملف.
+* 📄 **[00-Lesson_Crash_Course](https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/2-Network-Plus/00-Lesson_Crash_Course.md)** - الدرس التمهيدي: ملخص أساسيات الشبكات في 23 درس، وكل درس فيه رابط للموضوع الكامل المقابل له.
+
+---
+
+#### 📂 [🧭 TryHackMe Pre-Security Path (مسار ما قبل الأمن السيبراني)](https://github.com/mtzamr783-web/cybersecurity-roadmap/tree/main/3-Pre-Security-Path)
+أنهيت مسار **Pre-Security** على منصة **TryHackMe**، وهو مسار تأسيسي بيبني الأساس اللازم قبل دخول الأمن السيبراني: مفاهيم الأمن، وأساسيات الحاسوب وأنظمة التشغيل والبرمجيات والشبكات وآلية عمل الويب. وثّقت المسار كله في ملفات Markdown منسقة، وكل وحدة فيها بشرح موسّع وربط بالأمن الدفاعي (Blue Team).
+
+* 📄 **[README (الفهرس الرئيسي)](https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/3-Pre-Security-Path/README.md)** - فهرس بكل وحدات المسار ومواضيعها.
 
 <hr></hr>
 
@@ -83,5 +95,7 @@ class Profile(Moataz):
             "Programming": ["C++", "Python", "OOP", "DSA", "Algorithms"],
             "Development_Areas": ["Web Apps", "Desktop Apps"],
             "Infrastructure_&_OS": ["GNU/Linux", "Windows", "Computer Networks"],
-            "Security_Focus": ["Network Security", "Information Security", "Bash Scripting"]
+            "Security_Focus": ["Network Security", "Information Security", "Bash Scripting"],
+            "Chosen_Path": "Blue Team (Defensive Security)"
         }
+```
