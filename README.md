@@ -28,11 +28,11 @@
 <hr></hr>
 
 ### 🎓 Academic & Self-Learning Journey
-- 🏫 **University & College:** Al-Azhar University - Faculty of Technology and Education, specializing in **Computer Science (حاسب آلي)**.
-- 📚 **Academic Foundations:** Currently a **3rd-year student**, focusing on Software Engineering, Web Applications, and Desktop Applications development.
-- 💻 **Core Concepts Mastered:** Successfully completed advanced computing blocks including **Data Structures & Algorithms (DSA)**, **Object-Oriented Programming (OOP)**, and essential Computer Networks.
+- 🏫 **University & College:** جامعة الأزهر (Al-Azhar University) - كلية التربية، شعبة المكتبات والمعلومات وتكنولوجيا التعليم، تخصص **حاسب آلي** (Computer Science).
+- 📚 **Academic Foundations:** Currently a **3rd-year student**, focusing on programming, computer networks, and cybersecurity.
+- 💻 **Core Concepts Studied:** Studied core computing topics including **Data Structures & Algorithms (DSA)**, **Object-Oriented Programming (OOP)**, and essential Computer Networks (**CompTIA Network+**).
 - 🛡️ **Chosen Path:** I have chosen the **Blue Team** track (Defensive Security & SOC analysis), building the foundations to detect, analyze, and respond to threats.
-- 🎯 **Current Milestone:** Completed the **TryHackMe Pre-Security Path**, deepening network mastery, advancing **Python automation** scripting, and building solid practical blueprints in **Cybersecurity & Network Security**.
+- 🎯 **Current Milestone:** Completed the **TryHackMe Pre-Security Path** and now working through **Cyber Security 101**, while advancing **Python automation** scripting and building practical foundations in **Cybersecurity & Network Security**.
 
 <hr></hr>
 
@@ -45,7 +45,7 @@
 ---
 
 #### 📂 [💻 Programming (ملفات كورسات البرمجة)](https://github.com/mtzamr783-web/cybersecurity-roadmap/tree/main/1-Programming)
-يحتوي هذا المجلد على كافة ملفات الـ PDF والملخصات الخاصة برحلتي في أساسيات البرمجة، وهياكل البيانات، وتطبيقات اللغات التي أتقنتها:
+يحتوي هذا المجلد على كافة ملفات الـ PDF والملخصات الخاصة برحلتي في أساسيات البرمجة، وهياكل البيانات، وتطبيقات اللغات التي درستها:
 
 * 📄 **[basics](https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/1-Programming/basics.pdf)** - كتابة الأكواد البرمجية والتأسيس مع المهندس أسامة الزيرو بلغة C++.
 * 📄 **[functions-implementation](https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/1-Programming/functions-implementation.pdf)** - أكواد وتطبيقات عملية لشرح الدوال (Functions).
@@ -70,6 +70,15 @@
 
 * 📄 **[README (الفهرس الرئيسي)](https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/3-Pre-Security-Path/README.md)** - فهرس بكل وحدات المسار ومواضيعها.
 
+---
+
+#### 📂 [🛡️ TryHackMe Cyber Security 101](https://github.com/mtzamr783-web/cybersecurity-roadmap/tree/main/4-Cyber-Security-101) — قيد الدراسة حالياً
+المسار اللي بدرسه دلوقتي على **TryHackMe**، وبوثّق كل وحدة فيه أولاً بأول في ملفات Markdown.
+
+* 📄 **[README (الفهرس الرئيسي)](https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/4-Cyber-Security-101/README.md)** - فهرس بالوحدات المضافة.
+* 📄 **[01-Linux-Fundamentals](https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/4-Cyber-Security-101/01-Linux-Fundamentals.md)** - أساسيات لينكس (3 أجزاء).
+* 📄 **[02-Windows-and-AD-Fundamentals](https://github.com/mtzamr783-web/cybersecurity-roadmap/blob/main/4-Cyber-Security-101/02-Windows-and-AD-Fundamentals.md)** - أساسيات ويندوز والدليل النشط.
+
 <hr></hr>
 
 ![tools_I_use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20and%20Skills-orange)
@@ -85,15 +94,14 @@
 ```python
 # Moataz Amer's Profile - Overview
 
-class Profile(Moataz):
+class Profile:
     def __init__(self):
         self.name = "Moataz Amer"
         self.university = "Al-Azhar University"
         self.role = "Technology & Education (CS) Student | Cybersecurity Enthusiast"
-        
+
         self.core_skills = {
             "Programming": ["C++", "Python", "OOP", "DSA", "Algorithms"],
-            "Development_Areas": ["Web Apps", "Desktop Apps"],
             "Infrastructure_&_OS": ["GNU/Linux", "Windows", "Computer Networks"],
             "Security_Focus": ["Network Security", "Information Security", "Bash Scripting"],
             "Chosen_Path": "Blue Team (Defensive Security)"
