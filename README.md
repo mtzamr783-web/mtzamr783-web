@@ -6,9 +6,12 @@
 
 ### 🎓 Computer Science & Technology Student | Cybersecurity Enthusiast | 🛡️ Blue Team Path
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6A2B?style=for-the-badge&logo=githubpages&logoColor=white)](https://mtzamr783-web.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moataz-amer-539a02332?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1NNown4KTk/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mtzamr783@gmail.com)
+
+🌐 **Portfolio:** [mtzamr783-web.github.io](https://mtzamr783-web.github.io/)
 
 📱 **WhatsApp / Phone:** +201110197867 | +201050729854
 
@@ -28,7 +31,8 @@
 <hr></hr>
 
 ### 🎓 Academic & Self-Learning Journey
-- 🏫 **University & College:** جامعة الأزهر (Al-Azhar University) - كلية التربية، شعبة المكتبات والمعلومات وتكنولوجيا التعليم، تخصص **حاسب آلي** (Computer Science).
+- 🏫 **University & College:** Al-Azhar University, Faculty of Education (Libraries, Information & Educational Technology Division), Computer Science major.
+  - جامعة الأزهر - كلية التربية، شعبة المكتبات والمعلومات وتكنولوجيا التعليم، تخصص **حاسب آلي**
 - 📚 **Academic Foundations:** Currently a **3rd-year student**, focusing on programming, computer networks, and cybersecurity.
 - 💻 **Core Concepts Studied:** Studied core computing topics including **Data Structures & Algorithms (DSA)**, **Object-Oriented Programming (OOP)**, and essential Computer Networks (**CompTIA Network+**).
 - 🛡️ **Chosen Path:** I have chosen the **Blue Team** track (Defensive Security & SOC analysis), building the foundations to detect, analyze, and respond to threats.
@@ -99,6 +103,7 @@ class Profile:
         self.name = "Moataz Amer"
         self.university = "Al-Azhar University"
         self.role = "Technology & Education (CS) Student | Cybersecurity Enthusiast"
+        self.portfolio = "https://mtzamr783-web.github.io"
 
         self.core_skills = {
             "Programming": ["C++", "Python", "OOP", "DSA", "Algorithms"],
